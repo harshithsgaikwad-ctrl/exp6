@@ -1,1 +1,155 @@
+pro 1
+
+mkdir
+cd
+git init
+echo
+cat
+git status
+git add
+status
+git config user.name
+email
+git commit -m "version1"1.txt
+g ststus 
+g log
+cat 1.txt
+echo:"   " 1.txt
+git add 1.txt
+git status
+commitversion 2  1.txt
+git log 
+
+
+
+pro2
+
+
+mk
+cd
+echo" " 1.doc
+git init
+g status
+g add 1.doc
+git status
+git commit -m" save1" 1.doc
+
+username
+useremail
+commit
+git commit
+git log
+cat 1.doc
+g status
+git add1.d
+g status
+gg commi -m:"version1"1.doc
+git log
+echo
+cat1.d
+g add
+git commit-m "version2"
+git log
+cat1.doc
+git show (version cade)
+g branch
+g  b   feature-branch
+g b
+git checkout feature - branch
+git branch
+echo:" "
+git status
+git add2'txt
+git status
+gi  coomit -m"save 1"3.txt
+git branch
+g checkout master
+ merge feature - branch
+cat 2.txt
+git branch -d feature branch
+git branch
+
+
+
+pro3
+
+mkdir prog3
+cd prog3
+echo "Welcome to Git" > 1.txt 
+git init
+git status 
+git add 1.txt
+git config user.name "Your Name"
+git config user.email "your@email.com" 
+git commit -m "version 1" 1.txt
+echo "have a nice day" >> 1.txt 
+cat 1.txt
+git branch
+git stash 
+cat 1.txt
+git stash list
+git branch newb 
+git checkout newb 
+git stash apply
+cat 1.txt
+git add 1.txt
+git commit -m "version 2" 1.txt
+git log
+
+
+
+
+pro4
+
+
+mkdir gitlab4
+cd gitlab4
+git clone https://github.com/your-username/lab4.git
+dir
+cd lab4
+dir 
+git log
+
+
+pro 5
+
+
+mkdir pro5
+cd pro5
+git clone https://github.com/your-username/lab5.git
+cd lab5
+git log
+echo "good afternoon" >> 1.txt
+git add 1.txt
+git status
+git commit -m "1st save in local"
+git fetch origin
+git log --oneline --graph --all
+git rebase origin
+notepad 1.txt
+git add .
+git rebase --continue
+git log --oneline --graph --all
+git push origin
+
+
+
+
+pro 6
+
+
+
+mkdir exp6
+cd exp6
+git clone https://github.com/your-username/prog6.git
+cd prog6
+git branch -r
+git checkout feature-branch
+git branch
+git log --oneline
+git checkout main
+git log --oneline
+git merge --no-ff -m "Merged feature-branch into main" feature-branch
+git log –oneline 
+git push origin main
 
