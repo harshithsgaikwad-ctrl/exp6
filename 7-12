@@ -1,0 +1,138 @@
+pro 7
+
+mkdir prog7
+cd prog7
+git init
+git config user.name "Your Name"
+git config user.email "your@email.com"
+echo "Good Morning" > 1.txt
+git add 1.txt
+git commit -m "1st commit" 1.txt
+git tag V1.0
+git log --oneline
+echo "good afternoon" >> 1.txt
+git add .
+git commit -m "2nd commit" 1.txt
+git tag V1.1
+git log --oneline
+echo "good evening" >> 1.txt
+git add .
+git commit -m "3rd commit" 1.txt
+git tag V1.2
+git log --oneline
+git tag
+
+
+pro 8
+
+
+
+git init prg8
+cd prg8
+git config user.name "Your Name"
+git config user.email "your@email.com"
+echo "Hi" > 1.txt
+git add 1.txt
+git commit -m "1st commit in master branch" 1.txt
+git checkout -b source-branch
+echo "Good Morning" >> 1.txt
+git add 1.txt
+git commit -m "1st commit in source-branch"
+echo "Good Afternoon" >> 1.txt
+git add 1.txt
+git commit -m "2nd commit in source-branch"
+echo "Good evening" >> 1.txt
+git add 1.txt
+git commit -m "3rd commit in source-branch"
+git log --oneline
+git checkout master
+git cherry-pick 55474de
+# If conflict occurs, resolve it using these commands:
+notepad 1.txt
+git add 1.txt
+git cherry-pick --continue
+git log --oneline
+# Important exam command: cherry-pick a range of commits
+git cherry-pick <start-commit>^..<end-commit>
+
+
+
+pro 9
+
+mkdir lab9
+cd lab9
+git init
+git config user.name "Your Name"
+git config user.email "your@email.com"
+echo "Hi" > 1.txt
+git add 1.txt
+git commit -m "1st commit" 1.txt
+echo "Good Morning" >> 1.txt
+git add 1.txt
+git commit -m "2nd commit" 1.txt
+echo "Good Afternoon" >> 1.txt
+git add 1.txt
+git commit -m "3rd commit" 1.txt
+echo "Good Evening" >> 1.txt
+git add 1.txt
+git commit -m "4th commit" 1.txt
+echo "Good Night" >> 1.txt
+git add 1.txt
+git commit -m "5th commit" 1.txt
+git log --oneline
+git show 5ee78bb
+
+# Important exam command: display details of a specific
+commit
+git show <commit-id>
+
+
+
+  pro 10
+  mkdir prog10
+cd prog10
+git init
+git config user.name "Your Name"
+git config user.email "your@email.com"
+echo "Hii" > 1.txt
+git add 1.txt
+git status
+git commit -m "Save1" 1.txt
+echo "Hlo" > 2.txt
+git add 2.txt
+git status
+git config user.name "Another Name"
+git config user.email "another@email.com"
+git commit -m "Save2" 2.txt
+# Display commits by a specific author within a date range
+git log --author="JohnDoe" --since="2025-01-01" --until="2025-12-31" –oneline
+
+prog 11
+  git log -5 head
+
+
+
+pro 12
+mkdir program12
+cd program12
+git init
+git config user.name "Your Name"
+git config user.email "your@email.com"
+echo "Good Morning" > 1.txt
+git add 1.txt
+git commit -m "Save1" 1.txt
+echo "Good Afternoon" >> 1.txt
+git add 1.txt
+git commit -m "Save2" 1.txt
+echo "Good Evening" >> 1.txt
+git add 1.txt
+git commit -m "Save3" 1.txt
+git log --oneline
+# Undo the changes introduced by the required commit
+git revert <commit-id>
+# If a conflict occurs, resolve the file and stage it
+notepad 1.txt
+git add 1.txt
+git revert --continue
+git log --oneline
+cat 1.txt
