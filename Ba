@@ -1,0 +1,28 @@
+git init prg8
+cd prg8
+git config user.name "Your Name"
+git config user.email "your@email.com"
+echo "Hi" > 1.txt
+git add 1.txt
+git commit -m "1st commit in master branch" 1.txt
+git checkout -b source-branch
+echo "Good Morning" >> 1.txt
+git add 1.txt
+git commit -m "1st commit in source-branch"
+echo "Good Afternoon" >> 1.txt
+git add 1.txt
+git commit -m "2nd commit in source-branch"
+echo "Good evening" >> 1.txt
+git add 1.txt
+git commit -m "3rd commit in source-branch"
+git log --oneline
+git checkout master
+git cherry-pick 55474de
+# If conflict occurs, resolve it using these commands:
+notepad 1.txt
+git add 1.txt
+git cherry-pick --continue
+git log --oneline
+# Important exam command: cherry-pick a range of commits
+git cherry-pick <start-commit>^..<end-commit>
+
